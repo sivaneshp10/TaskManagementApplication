@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Task Management Application</h1>
+
+        <!-- Authentication Section -->
+        <div id="auth-section">
+
+            <div class="auth-box">
+
+                <h2>Login</h2>
+
+                <input
+                    type="email"
+                    id="login-email"
+                    placeholder="Email"
+                >
+
+                <input
+                    type="password"
+                    id="login-password"
+                    placeholder="Password"
+                >
+
+                <button onclick="login()">Login</button>
+
+                <p id="login-message"></p>
+
+            </div>
+
+            <div class="auth-box">
+
+                <h2>Register</h2>
+
+                <input
+                    type="text"
+                    id="register-name"
+                    placeholder="Name"
+                >
+
+                <input
+                    type="email"
+                    id="register-email"
+                    placeholder="Email"
+                >
+
+                <input
+                    type="password"
+                    id="register-password"
+                    placeholder="Password"
+                >
+
+                <button onclick="register()">Register</button>
+
+                <p id="register-message"></p>
+
+            </div>
+
+        </div>
+
+        <!-- Task Section -->
+        <div id="task-section" style="display: none;">
+
+            <div class="top-bar">
+
+                <h2>My Tasks</h2>
+
+                <button onclick="logout()">Logout</button>
+
+            </div>
+
+            <!-- Add Task -->
+            <div class="task-form">
+
+                <h3>Add New Task</h3>
+
+                <input
+                    type="text"
+                    id="task-title"
+                    placeholder="Task title"
+                >
+
+                <textarea
+                    id="task-description"
+                    placeholder="Task description"
+                ></textarea>
+
+                <select id="task-status">
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+                <input
+                    type="date"
+                    id="task-due-date"
+                >
+
+                <button onclick="createTask()">Add Task</button>
+
+                <p id="task-message"></p>
+
+            </div>
+
+            <!-- Tasks -->
+            <div id="tasks-container"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
